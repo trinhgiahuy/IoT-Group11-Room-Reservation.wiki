@@ -1,3 +1,3 @@
-Welcome to the IoT-Group11-Room-Reservation wiki!
+# Welcome to the IoT-Group11-Room-Reservation wiki!
 
-Here is documentation
+## Here is documentation
